@@ -7,7 +7,7 @@
    · VERSION 은 build.py 가 index.html 내용으로 바꿔 넣는다. */
 'use strict';
 
-const VERSION = 'church-qt-6f8d4784dd';
+const VERSION = 'church-qt-997cf9695a';
 const SHELL_CACHE = VERSION + '-shell';
 const RUNTIME_CACHE = VERSION + '-runtime';
 
